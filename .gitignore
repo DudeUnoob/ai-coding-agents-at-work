@@ -1,0 +1,13 @@
+data/
+node_modules/
+*.pdf
+AI_Coding_Agents_at_Work*.pptx
+build_deck.js
+fix_chart_workbooks.py
+rebuild.sh
+package.json
+package-lock.json
+SCRIPT.md
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/

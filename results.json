@@ -1,0 +1,631 @@
+{
+  "raw_rows": {
+    "2025": 49191,
+    "2026": 30903
+  },
+  "raw_cols": {
+    "2025": 172,
+    "2026": 212
+  },
+  "pros": {
+    "2025": 37467,
+    "2026": 20220
+  },
+  "answered_ai_q": {
+    "2025": 26045,
+    "2026": 11803
+  },
+  "ai_users": {
+    "2025": 21034,
+    "2026": 10307
+  },
+  "ai_use_pct": {
+    "2025": 80.8,
+    "2026": 87.3
+  },
+  "daily_pct": {
+    "2025": 50.6,
+    "2026": 57.7
+  },
+  "agent_pct": {
+    "2025": 31.9,
+    "2026": 29.4
+  },
+  "coding_agent_pct_2026": 73.7,
+  "heavy_users_2026": 35.2,
+  "top_agents_2026": {
+    "Claude Code": 71.3,
+    "GitHub Copilot": 61.2,
+    "OpenAI Codex": 30.9,
+    "Cursor": 27.3,
+    "Google Antigravity": 15.2,
+    "JetBrains AI": 13.7
+  },
+  "favorable_pct": {
+    "2025": 61.2,
+    "2026": 63.3
+  },
+  "unfavorable_pct": {
+    "2025": 19.6,
+    "2026": 21.9
+  },
+  "complex": {
+    "2025": {
+      "n": 21796,
+      "good_pct": 34.3,
+      "very_well_pct": 4.6,
+      "bad_pct": 48.9,
+      "dist": {
+        "Very poor at handling complex tasks": 22.0,
+        "Bad at handling complex tasks": 26.9,
+        "Neither good or bad at handling complex tasks": 16.8,
+        "Good, but not great at handling complex tasks": 29.7,
+        "Very well at handling complex tasks": 4.6
+      }
+    },
+    "2026": {
+      "n": 9598,
+      "good_pct": 59.8,
+      "very_well_pct": 17.8,
+      "bad_pct": 25.3,
+      "dist": {
+        "Very poor at handling complex tasks": 8.4,
+        "Bad at handling complex tasks": 16.9,
+        "Neither good or bad at handling complex tasks": 14.9,
+        "Good, but not great at handling complex tasks": 42.0,
+        "Very well at handling complex tasks": 17.8
+      }
+    },
+    "test": {
+      "mannwhitney_p": 0.0,
+      "chi2": 2636.0,
+      "chi2_p": 0.0,
+      "dof": 4
+    }
+  },
+  "trust_dist": {
+    "2025": {
+      "Highly distrust": 19.7,
+      "Somewhat distrust": 26.3,
+      "Neither trust nor distrust": 21.7,
+      "Somewhat trust": 29.7,
+      "Highly trust": 2.7
+    },
+    "2026": {
+      "I do not trust it for most work tasks": 12.7,
+      "I trust it for low-risk work tasks only": 15.4,
+      "I trust it when I can easily verify the output": 48.6,
+      "I trust it for many tasks, but not important work decisions": 16.4,
+      "I trust it for many tasks, including important work decisions": 6.9
+    }
+  },
+  "distrust_pct_2025": 45.9,
+  "verify_first_2026": 48.6,
+  "trust_important_2026": 6.9,
+  "frustration_2025": {
+    "almost_right": 75.8,
+    "debug_more_time": 49.0,
+    "less_confident": 22.0,
+    "hard_to_understand": 15.7,
+    "n": 19778
+  },
+  "disruption_2026": {
+    "plausible_wrong": 71.9,
+    "hard_to_review": 58.3,
+    "missing_context": 50.6,
+    "hallucinated_pkg": 45.4,
+    "security": 22.9,
+    "n": 9514
+  },
+  "benefit_pct": {
+    "2025": 68.6,
+    "2026": 79.6
+  },
+  "benefit_n": {
+    "2025": 10223,
+    "2026": 8804
+  },
+  "task_useful_2026": {
+    "Design": 59.2,
+    "Implementation": 79.6,
+    "Review": 72.5,
+    "Debugging/refactoring": 77.9,
+    "Documentation": 73.1,
+    "Architecture exploration": 68.4,
+    "Communication": 40.7
+  },
+  "task_satisfaction_2026": {
+    "Design": {
+      "improved": 46.1,
+      "decreased": 13.2
+    },
+    "Implementation": {
+      "improved": 60.1,
+      "decreased": 21.6
+    },
+    "Review": {
+      "improved": 55.3,
+      "decreased": 12.7
+    },
+    "Debugging/refactoring": {
+      "improved": 67.3,
+      "decreased": 10.6
+    },
+    "Documentation": {
+      "improved": 60.9,
+      "decreased": 9.9
+    },
+    "Architecture exploration": {
+      "improved": 55.8,
+      "decreased": 9.3
+    },
+    "Communication": {
+      "improved": 30.3,
+      "decreased": 18.3
+    }
+  },
+  "agent_impact_2025": {
+    "increased my productivity": 68.6,
+    "reduced the time spent on specific development tasks": 70.2,
+    "helped me automate repetitive tasks": 64.3,
+    "accelerated my learning about new technologies or codebases": 62.5,
+    "helped me solve complex problems more effectively": 47.9,
+    "improved the quality of my code": 35.8,
+    "improved collaboration within my team": 15.8
+  },
+  "trust_vs_benefit": {
+    "2025": {
+      "n": 10188,
+      "chi2": 1101.8,
+      "p": 3.1002475538801996e-237,
+      "dof": 4,
+      "cramers_v": 0.329,
+      "spearman_rho": 0.404,
+      "spearman_p": 0.0,
+      "benefit_by_trust": {
+        "Highly distrust": 39.5,
+        "Somewhat distrust": 54.0,
+        "Neither trust nor distrust": 69.5,
+        "Somewhat trust": 82.6,
+        "Highly trust": 91.0
+      },
+      "n_by_trust": {
+        "Highly distrust": 1050,
+        "Somewhat distrust": 2418,
+        "Neither trust nor distrust": 2440,
+        "Somewhat trust": 3871,
+        "Highly trust": 409
+      }
+    },
+    "2026": {
+      "n": 8771,
+      "chi2": 1228.2,
+      "p": 1.2294155195535273e-264,
+      "dof": 4,
+      "cramers_v": 0.374,
+      "spearman_rho": 0.471,
+      "spearman_p": 0.0,
+      "benefit_by_trust": {
+        "I do not trust it for most work tasks": 48.3,
+        "I trust it for low-risk work tasks only": 66.1,
+        "I trust it when I can easily verify the output": 83.0,
+        "I trust it for many tasks, but not important work decisions": 96.2,
+        "I trust it for many tasks, including important work decisions": 98.9
+      },
+      "n_by_trust": {
+        "I do not trust it for most work tasks": 1085,
+        "I trust it for low-risk work tasks only": 1287,
+        "I trust it when I can easily verify the output": 4284,
+        "I trust it for many tasks, but not important work decisions": 1485,
+        "I trust it for many tasks, including important work decisions": 630
+      }
+    }
+  },
+  "cleaning": {
+    "workexp_gt50_2025": 60,
+    "workexp_gt50_2026": 50,
+    "aitoolcount_max_2026": 999999999999999.0,
+    "aitoolcount_gt50_2026": 44,
+    "aitoolcount_median_2026": 2.0
+  },
+  "by_experience": {
+    "2025": {
+      "0-2 yrs": {
+        "benefit": 72.7,
+        "trust_high": 33.0,
+        "complex_good": 36.2,
+        "n_benefit": 827
+      },
+      "3-5 yrs": {
+        "benefit": 72.1,
+        "trust_high": 34.6,
+        "complex_good": 36.5,
+        "n_benefit": 1603
+      },
+      "6-10 yrs": {
+        "benefit": 70.8,
+        "trust_high": 33.1,
+        "complex_good": 34.0,
+        "n_benefit": 2415
+      },
+      "11-20 yrs": {
+        "benefit": 67.6,
+        "trust_high": 32.1,
+        "complex_good": 32.7,
+        "n_benefit": 3098
+      },
+      "21+ yrs": {
+        "benefit": 63.2,
+        "trust_high": 29.7,
+        "complex_good": 33.5,
+        "n_benefit": 2047
+      },
+      "_spearman": {
+        "rho": -0.066,
+        "p": 4.735441114946589e-11,
+        "n": 9990
+      }
+    },
+    "2026": {
+      "0-2 yrs": {
+        "benefit": 73.3,
+        "trust_high": 20.2,
+        "complex_good": 52.9,
+        "n_benefit": 585
+      },
+      "3-5 yrs": {
+        "benefit": 75.4,
+        "trust_high": 21.1,
+        "complex_good": 54.9,
+        "n_benefit": 1103
+      },
+      "6-10 yrs": {
+        "benefit": 79.2,
+        "trust_high": 23.3,
+        "complex_good": 58.3,
+        "n_benefit": 1878
+      },
+      "11-20 yrs": {
+        "benefit": 80.4,
+        "trust_high": 23.5,
+        "complex_good": 60.2,
+        "n_benefit": 2950
+      },
+      "21+ yrs": {
+        "benefit": 82.3,
+        "trust_high": 25.1,
+        "complex_good": 64.8,
+        "n_benefit": 2226
+      },
+      "_spearman": {
+        "rho": 0.105,
+        "p": 5.0112426760559584e-23,
+        "n": 8742
+      }
+    }
+  },
+  "by_org": {
+    "2025": {
+      "Solo": {
+        "benefit": 72.2,
+        "trust_high": 38.5,
+        "n_benefit": 352
+      },
+      "<20": {
+        "benefit": 73.0,
+        "trust_high": 33.2,
+        "n_benefit": 1517
+      },
+      "20-99": {
+        "benefit": 69.5,
+        "trust_high": 33.0,
+        "n_benefit": 1872
+      },
+      "100-499": {
+        "benefit": 67.2,
+        "trust_high": 31.7,
+        "n_benefit": 1665
+      },
+      "500-999": {
+        "benefit": 67.7,
+        "trust_high": 32.7,
+        "n_benefit": 603
+      },
+      "1k-5k": {
+        "benefit": 65.1,
+        "trust_high": 31.2,
+        "n_benefit": 1053
+      },
+      "5k-10k": {
+        "benefit": 68.6,
+        "trust_high": 31.1,
+        "n_benefit": 389
+      },
+      "10k+": {
+        "benefit": 65.2,
+        "trust_high": 32.8,
+        "n_benefit": 1266
+      },
+      "_spearman": {
+        "rho": -0.072,
+        "p": 2.0895321265115784e-11,
+        "n": 8717
+      }
+    },
+    "2026": {
+      "Solo": {
+        "benefit": 82.4,
+        "trust_high": 27.2,
+        "n_benefit": 675
+      },
+      "<20": {
+        "benefit": 80.7,
+        "trust_high": 25.0,
+        "n_benefit": 1475
+      },
+      "20-99": {
+        "benefit": 79.0,
+        "trust_high": 22.8,
+        "n_benefit": 1667
+      },
+      "100-499": {
+        "benefit": 81.4,
+        "trust_high": 24.3,
+        "n_benefit": 1555
+      },
+      "500-999": {
+        "benefit": 78.6,
+        "trust_high": 21.5,
+        "n_benefit": 548
+      },
+      "1k-5k": {
+        "benefit": 78.4,
+        "trust_high": 22.0,
+        "n_benefit": 1040
+      },
+      "5k-10k": {
+        "benefit": 78.8,
+        "trust_high": 21.5,
+        "n_benefit": 415
+      },
+      "10k+": {
+        "benefit": 77.9,
+        "trust_high": 22.0,
+        "n_benefit": 1297
+      },
+      "_spearman": {
+        "rho": -0.045,
+        "p": 2.4341364289572052e-05,
+        "n": 8672
+      }
+    }
+  },
+  "logit": {
+    "2025": {
+      "n": 8242,
+      "base_rate": 69.6,
+      "cv_auc": 0.763,
+      "coef": {
+        "Trust in AI output": {
+          "odds_ratio": 1.42,
+          "ci_low": 1.34,
+          "ci_high": 1.52,
+          "p": 1.3933478389153213e-27
+        },
+        "AI handles complex tasks": {
+          "odds_ratio": 1.53,
+          "ci_low": 1.44,
+          "ci_high": 1.64,
+          "p": 2.366494824035506e-38
+        },
+        "Years of experience": {
+          "odds_ratio": 0.89,
+          "ci_low": 0.84,
+          "ci_high": 0.93,
+          "p": 6.791497910725629e-06
+        },
+        "Organization size": {
+          "odds_ratio": 0.97,
+          "ci_low": 0.92,
+          "ci_high": 1.02,
+          "p": 0.21302569077674915
+        },
+        "Daily AI use": {
+          "odds_ratio": 1.76,
+          "ci_low": 1.68,
+          "ci_high": 1.85,
+          "p": 1.1679999926986575e-110
+        },
+        "Debug/review burden": {
+          "odds_ratio": 0.93,
+          "ci_low": 0.88,
+          "ci_high": 0.99,
+          "p": 0.015209166113766416
+        }
+      }
+    },
+    "2026": {
+      "n": 8151,
+      "base_rate": 81.2,
+      "cv_auc": 0.871,
+      "coef": {
+        "Trust in AI output": {
+          "odds_ratio": 1.69,
+          "ci_low": 1.56,
+          "ci_high": 1.83,
+          "p": 2.5306768627383057e-37
+        },
+        "AI handles complex tasks": {
+          "odds_ratio": 2.61,
+          "ci_low": 2.41,
+          "ci_high": 2.82,
+          "p": 2.5680959227175968e-132
+        },
+        "Years of experience": {
+          "odds_ratio": 1.03,
+          "ci_low": 0.96,
+          "ci_high": 1.11,
+          "p": 0.3994774531301607
+        },
+        "Organization size": {
+          "odds_ratio": 0.97,
+          "ci_low": 0.91,
+          "ci_high": 1.04,
+          "p": 0.40844957191925135
+        },
+        "Daily AI use": {
+          "odds_ratio": 1.94,
+          "ci_low": 1.82,
+          "ci_high": 2.07,
+          "p": 5.319556685682808e-94
+        },
+        "Debug/review burden": {
+          "odds_ratio": 0.95,
+          "ci_low": 0.89,
+          "ci_high": 1.02,
+          "p": 0.16062892353712188
+        }
+      }
+    }
+  },
+  "model_eval": {
+    "2025": {
+      "n_train": 6593,
+      "n_test": 1649,
+      "baseline": {
+        "accuracy": 0.696,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.41,
+        "no_benefit_recall": 0.0
+      },
+      "logistic": {
+        "accuracy": 0.758,
+        "balanced_accuracy": 0.659,
+        "macro_f1": 0.672,
+        "no_benefit_recall": 0.404
+      },
+      "balanced_logistic": {
+        "accuracy": 0.699,
+        "balanced_accuracy": 0.69,
+        "macro_f1": 0.67,
+        "no_benefit_recall": 0.667
+      }
+    },
+    "2026": {
+      "n_train": 6520,
+      "n_test": 1631,
+      "baseline": {
+        "accuracy": 0.812,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.448,
+        "no_benefit_recall": 0.0
+      },
+      "logistic": {
+        "accuracy": 0.853,
+        "balanced_accuracy": 0.713,
+        "macro_f1": 0.734,
+        "no_benefit_recall": 0.489
+      },
+      "balanced_logistic": {
+        "accuracy": 0.774,
+        "balanced_accuracy": 0.785,
+        "macro_f1": 0.709,
+        "no_benefit_recall": 0.801
+      }
+    }
+  },
+  "agent_users_2025": {
+    "n": 7149,
+    "benefit_pct": 75.9,
+    "autocomplete_only_rated": 3028,
+    "benefit_by_trust": {
+      "Highly distrust": 46.5,
+      "Somewhat distrust": 60.8,
+      "Neither trust nor distrust": 77.1,
+      "Somewhat trust": 87.9,
+      "Highly trust": 92.6
+    },
+    "benefit_by_frequency": {
+      "Yes, I use AI agents at work daily": {
+        "benefit": 89.5,
+        "n": 3341
+      },
+      "Yes, I use AI agents at work weekly": {
+        "benefit": 74.6,
+        "n": 2078
+      },
+      "Yes, I use AI agents at work monthly or infrequently": {
+        "benefit": 51.0,
+        "n": 1730
+      }
+    },
+    "trust_chi2": 785.8,
+    "trust_p": 9.123473347653909e-169
+  },
+  "org_policy_2026": {
+    "AI use is mostly optional and left up to individuals": {
+      "favorable": 60.7,
+      "n": 2649
+    },
+    "My organization provides approved AI tools and guidance for how to use them": {
+      "favorable": 69.1,
+      "n": 2391
+    },
+    "Some teams actively encourage AI use, but practices vary across the organization": {
+      "favorable": 63.8,
+      "n": 1529
+    },
+    "My organization expects some employees to use AI tools for certain types of work": {
+      "favorable": 61.0,
+      "n": 1201
+    },
+    "My organization measures or evaluates AI use as part of employee or team performance": {
+      "favorable": 59.1,
+      "n": 1037
+    },
+    "My organization does not currently use AI tools or agents for work": {
+      "favorable": 49.6,
+      "n": 117
+    }
+  },
+  "avoid_2026": {
+    "I do not avoid using AI at work or school": 44.2,
+    "Concern over losing job skills or training an AI to replace you": 16.5,
+    "Moral or ethical concerns": 14.0,
+    "Issues with privacy or security": 12.7,
+    "Environmental concerns": 8.0,
+    "Other, please specify:": 2.5,
+    "Difficulty or lack of training": 2.1
+  },
+  "deskilling": {
+    "2025_less_confident": 22.0,
+    "2026_avoid_skill_loss": 16.5
+  },
+  "delegated_2026": {
+    "Writing, editing, or generating code": 74.9,
+    "Debugging or troubleshooting": 64.3,
+    "Writing or maintaining tests": 54.8,
+    "Writing or updating documentation": 49.6,
+    "Reviewing code, pull requests, or technical changes": 47.3,
+    "Making technical design or architecture decisions": 27.1
+  },
+  "hours_vs_benefit_2026": {
+    "<1 hour and not every day": 60.1,
+    "<1 hour every day": 67.1,
+    "1-2 hours/day": 83.8,
+    "2-4 hours/day": 92.2,
+    "4+ hours/day": 96.4
+  },
+  "jobsat_by_benefit": {
+    "2025": {
+      "benefit": 7.38,
+      "no_benefit": 7.13,
+      "mw_p": 1.3575032698998401e-08
+    },
+    "2026": {
+      "benefit": 7.15,
+      "no_benefit": 6.67,
+      "mw_p": 3.0757937948418344e-17
+    }
+  }
+}
